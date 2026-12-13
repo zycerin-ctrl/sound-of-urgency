@@ -1,0 +1,549 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FlashMart | Sound of Urgency</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+
+<body>
+
+  <header class="site-header">
+    
+    <span class="brand">FlashMart<span>.</span></span>
+    <span class="header-label">THE SHOPPING EXPERIENCE</span>
+
+    <button id="sound-toggle"
+        type="button"
+        aria-pressed="false"
+        hidden>
+        Sound on
+    </button>
+
+    <button id="exit-experience" type="button" hidden>
+        Exit Experience
+    </button>
+
+  </header>
+
+  <main>
+
+    <section id="intro">
+
+      <div class="hero">
+
+        <div class="hero-images" aria-hidden="true">
+          <div class="hero-slide slide-one"></div>
+          <div class="hero-slide slide-two"></div>
+          <div class="hero-slide slide-three"></div>
+        </div>
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+          <p class="eyebrow">THE LIMITED-TIME EXPERIENCE</p>
+          <h1 tabindex="-1">Every second<br>counts.</h1>
+          <p class="hero-subtitle">
+            One offer. Two ways to experience it.
+          </p>
+        </div>
+
+        <button id="pause-motion" type="button">
+          Pause animation
+        </button>
+
+      </div>
+
+      <div class="experience">
+
+        <h2>Choose your experience.</h2>
+
+        <p class="experience-description">
+          Explore the same shopping journey with or without sound.
+        </p>
+
+        <div class="mode-grid">
+
+          <div class="mode-card">
+
+            <span class="mode-number">01</span>
+
+            <svg class="mode-icon" viewBox="0 0 24 24"
+                 fill="none" stroke="currentColor"
+                 stroke-width="1.5" aria-hidden="true">
+              <path d="M11 5L6 9H3V15H6L11 19Z"/>
+              <path d="M16 9L22 15M22 9L16 15"/>
+            </svg>
+
+            <h3>Silent Mode</h3>
+
+            <p>Experience shopping without auditory notifications.</p>
+
+            <button id="silent" type="button">
+              Start Shopping →
+            </button>
+
+          </div>
+
+          <div class="mode-card">
+
+            <span class="mode-number">02</span>
+
+            <svg class="mode-icon" viewBox="0 0 24 24"
+                 fill="none" stroke="currentColor"
+                 stroke-width="1.5" aria-hidden="true">
+              <path d="M11 5L6 9H3V15H6L11 19Z"/>
+              <path d="M15 8C18 10 18 14 15 16"/>
+              <path d="M18 5C23 9 23 15 18 19"/>
+            </svg>
+
+            <h3>Sound Mode</h3>
+
+            <p>Experience shopping with auditory notifications.</p>
+
+            <button id="sound" type="button">
+              Start Shopping →
+            </button>
+
+          </div>
+
+        </div>
+
+        <p id="audio-message" role="status"></p>
+
+        <p class="simulation-note">
+          This is a simulated shopping experience.
+          No real purchases or payments will take place.
+        </p>
+
+      </div>
+
+    </section>
+
+    
+<section id="offer" hidden aria-label="Limited-time offer">
+
+  <div class="offer-line">
+    <div class="offer-details">
+      <span class="offer-label">YOUR EXCLUSIVE OFFER</span>
+      <strong>£10 coupon</strong>
+    </div>
+
+    <time id="clock"
+          role="timer"
+          aria-label="Time left on coupon">
+      01:00
+    </time>
+  </div>
+
+  <p id="coupon-status" role="status"></p>
+
+</section>
+
+
+<section id="product" class="product" hidden
+         aria-labelledby="product-title">
+
+  <div class="product-breadcrumb">
+    FlashMart / Accessories / Handbags
+  </div>
+
+  <div class="product-layout">
+
+    <div class="product-gallery">
+
+      <span class="product-tag">THE ACCESSORIES EDIT</span>
+
+      <img src="assets/handbag.jpg"
+           alt="Red handbag">
+
+    </div>
+
+    <div class="product-information">
+
+      <p class="product-label">FLASHMART COLLECTION</p>
+
+      <h1 id="product-title" tabindex="-1">
+        Ruby Mini Handbag
+      </h1>
+
+      <p class="product-subtitle">
+        Everyday elegance, effortlessly styled.
+      </p>
+
+      <p class="price">£24.00</p>
+
+      <p class="product-description">
+  A compact red handbag with a distinctive silhouette.
+  Designed to complement everyday outfits and special occasions.
+</p>
+
+      <div class="product-specifications">
+
+  <div class="specification">
+    <span>Colour</span>
+    <strong>Ruby Red</strong>
+  </div>
+
+  <div class="specification">
+    <span>Style</span>
+    <strong>Structured handbag</strong>
+  </div>
+
+  <div class="specification">
+    <span>Size</span>
+    <strong>Mini</strong>
+  </div>
+
+</div>
+
+      <div id="product-offer"></div>
+
+      <button id="add" class="purchase-button">
+        Add to Bag →
+      </button>
+
+      <div class="product-service">
+        <p>Free standard delivery</p>
+        <p>30-day returns</p>
+      </div>
+
+      <p class="product-note">
+        Simulated product. No real purchase will be made.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+    
+<section id="cart" hidden>
+
+  <div class="shopping-progress">
+    <strong>Shopping Bag</strong>
+    <span>—</span>
+    <span>Checkout</span>
+    <span>—</span>
+    <span>Confirmation</span>
+  </div>
+
+  <h1 class="shopping-title" tabindex="-1">
+    Your Shopping Bag
+  </h1>
+
+  <p class="shopping-subtitle">
+    1 item in your bag
+  </p>
+
+  <div class="cart-layout">
+
+    <div class="cart-item">
+
+      <img src="assets/handbag.jpg"
+           alt="Red handbag">
+
+      <div class="cart-item-information">
+
+        <p class="product-label">
+          FLASHMART COLLECTION
+        </p>
+
+        <h2>Ruby Mini Handbag</h2>
+
+        <p>Red finish · Compact design</p>
+
+        <p>Quantity: 1</p>
+
+        <strong class="cart-item-price">
+          £24.00
+        </strong>
+
+      </div>
+
+      <button id="back-product" class="secondary">
+        ← Continue Shopping
+      </button>
+
+    </div>
+
+    <div class="order-summary">
+
+      <h2>Order Summary</h2>
+
+      <dl class="summary-prices">
+
+        <div>
+          <dt>Subtotal</dt>
+          <dd>£24.00</dd>
+        </div>
+
+        <div>
+          <dt>Coupon discount</dt>
+          <dd id="cart-discount">£10.00</dd>
+        </div>
+
+        <div>
+          <dt>Delivery</dt>
+          <dd>Free</dd>
+        </div>
+
+        <div class="summary-total">
+          <dt>Total</dt>
+          <dd id="cart-total">£14.00</dd>
+        </div>
+
+      </dl>
+
+      <div id="cart-offer"></div>
+
+      <button id="checkout-button"
+              class="purchase-button">
+        Proceed to Checkout →
+      </button>
+
+      <p class="cart-note">
+        Simulated shopping. No real payment required.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+    
+<section id="checkout" hidden>
+
+  <div class="shopping-progress">
+    <span>Shopping Bag</span>
+    <span>—</span>
+    <strong>Checkout</strong>
+    <span>—</span>
+    <span>Confirmation</span>
+  </div>
+
+  <h1 class="shopping-title" tabindex="-1">
+    Checkout
+  </h1>
+
+  <p class="shopping-subtitle">
+    Review your order before completing your purchase.
+  </p>
+
+  <div class="checkout-layout">
+
+    <div class="checkout-review">
+
+      <h2>Review Your Order</h2>
+
+      <div class="checkout-item">
+
+        <img src="assets/handbag.jpg"
+             alt="Red handbag">
+
+        <div>
+          <p class="product-label">
+            FLASHMART COLLECTION
+          </p>
+
+          <h3>Ruby Mini Handbag</h3>
+
+          <p>Quantity: 1</p>
+
+          <strong>£24.00</strong>
+        </div>
+
+      </div>
+
+      <div class="checkout-detail">
+        <h3>Delivery</h3>
+        <p>Free standard delivery</p>
+      </div>
+
+      <div class="checkout-detail">
+        <h3>Payment</h3>
+        <p>Simulated payment</p>
+        <p class="payment-note">
+          No personal or payment details are required.
+        </p>
+      </div>
+
+    </div>
+
+    <div class="order-summary">
+
+      <h2>Order Summary</h2>
+
+      <dl class="summary-prices">
+
+        <div>
+          <dt>Subtotal</dt>
+          <dd>£24.00</dd>
+        </div>
+
+        <div>
+          <dt>Coupon discount</dt>
+          <dd id="discount">£0.00</dd>
+        </div>
+
+        <div>
+          <dt>Delivery</dt>
+          <dd>Free</dd>
+        </div>
+
+        <div class="summary-total">
+          <dt>Total</dt>
+          <dd id="total">£24.00</dd>
+        </div>
+
+      </dl>
+
+      <div id="checkout-offer"></div>
+
+      <button id="order" class="purchase-button">
+        Place Order →
+      </button>
+
+      <button id="back-cart" class="secondary">
+        ← Back to Shopping Bag
+      </button>
+
+      <p class="cart-note">
+        This is a simulated order.
+        No real payment will be processed.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+    
+<section id="complete" hidden>
+
+  <div class="completion-header">
+
+    <div class="success-icon" aria-hidden="true">
+      ✓
+    </div>
+
+    <p class="completion-label">ORDER CONFIRMED</p>
+
+    <h1 tabindex="-1">
+      Thank you for shopping.
+    </h1>
+
+    <p>Your simulated order has been completed.</p>
+
+  </div>
+
+  <div class="receipt-card">
+
+    <h2>Order Details</h2>
+
+    <dl class="summary-prices">
+
+      <div>
+        <dt>Ruby Mini Handbag</dt>
+        <dd>£24.00</dd>
+      </div>
+
+      <div>
+        <dt>Coupon saving</dt>
+        <dd id="final-discount">£0.00</dd>
+      </div>
+
+      <div class="summary-total">
+        <dt>Simulated order total</dt>
+        <dd id="receipt">£24.00</dd>
+      </div>
+
+    </dl>
+
+  </div>
+
+  <div class="reflection-card">
+
+    <p class="completion-label">TAKE A MOMENT</p>
+
+    <h2>Did you feel rushed?</h2>
+
+    <p id="reflection-question"></p>
+
+    <p class="comparison-note">
+      Try the other mode to compare your experience.
+    </p>
+
+    <button id="restart">
+      Try Another Mode →
+    </button>
+
+  </div>
+
+  <p class="completion-note">
+    No real purchase or payment was made.
+  </p>
+
+</section>
+
+</main>
+
+
+  
+<dialog id="coupon" aria-labelledby="coupon-title">
+
+  <div class="coupon-content">
+
+    <p class="coupon-eyebrow">EXCLUSIVE OFFER FOR YOU</p>
+
+    <div class="coupon-ticket">
+      <span class="coupon-value">£10 OFF</span>
+      <span class="coupon-label">
+        Your exclusive shopping coupon
+      </span>
+    </div>
+
+    <h2 id="coupon-title">
+      Coupon successfully applied!
+    </h2>
+
+    <p class="coupon-description">
+      Your exclusive discount is available for a limited time.
+    </p>
+
+    <div class="coupon-countdown">
+      <span>OFFER EXPIRES IN</span>
+
+      <p id="dialog-clock"
+         role="timer"
+         aria-label="Time remaining on coupon">
+        01:00
+      </p>
+    </div>
+
+    <button id="claim" class="coupon-button">
+      Shop Now →
+    </button>
+
+    </div>
+
+</dialog>
+
+
+  <footer class="site-footer">
+    <span>FlashMart.</span>
+    <span>Sound of Urgency</span>
+  </footer>
+
+</body>
+
+</html>

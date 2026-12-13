@@ -1,0 +1,42 @@
+FlashMart — Sound of Urgency
+Non-original Materials
+
+Image 01
+
+File: assets/hero/hero-1.jpg
+File: assets/handbag.jpg
+Title: Red Bag on Pink Background
+Creator: Muneeb Malhotra
+Platform: Pexels
+Source: https://www.pexels.com/photo/red-bag-on-pink-background-22434768/
+Licence: Pexels Licence
+Licence URL: https://www.pexels.com/license/
+Usage: Homepage slideshow and product photography
+Accessed: 13 December 2026
+
+
+
+Image 02
+
+File: assets/hero/hero-2.jpg
+Title: Pink Bag with Handles
+Creator: Muneeb Malhotra
+Platform: Pexels
+Source: https://www.pexels.com/photo/pink-bag-with-handles-23223829/
+Licence: Pexels Licence
+Licence URL: https://www.pexels.com/license/
+Usage: Homepage slideshow
+Accessed: 13 December 2026
+
+
+Image 03
+
+File: assets/hero/hero-3.jpg
+Title: Pink Leather Handbag
+Creator: Muneeb Malhotra
+Platform: Pexels
+Source: https://www.pexels.com/photo/pink-leather-handbag-23223842/
+Licence: Pexels Licence
+Licence URL: https://www.pexels.com/license/
+Usage: Homepage slideshow
+Accessed: 13 December 2026
